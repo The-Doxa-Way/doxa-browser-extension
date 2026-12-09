@@ -25,7 +25,7 @@
     "@thedoxaway/mcp-client": "^0.2.4"
   },
   "devDependencies": {
-    "@types/chrome": "^0.3.9",
+    "@types/chrome": "^0.3.10",
     "typescript": "^7.0.2"
   }
 }
